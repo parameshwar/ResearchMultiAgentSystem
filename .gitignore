@@ -1,0 +1,6 @@
+.env
+.env.*
+.reseachenv
+__pycache__/
+*.py[codz]
+*$py.class
